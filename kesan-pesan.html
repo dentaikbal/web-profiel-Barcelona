@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesan dan Kesan | FC Barcelona</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="logo%20barcelona%20baru.jpg" alt="" aria-hidden="true"><span>FC Barcelona</span></a>
+    <button class="menu-toggle" aria-label="Buka menu" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a><a href="sejarah.html">Sejarah</a>
+      <a href="pemain.html">Pemain berprestasi</a><a href="prestasi.html">Prestasi klub</a>
+      <a href="forum.html">Forum</a><a href="kesan-pesan.html" aria-current="page">Pesan &amp; Kesan</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-banner"><div class="wrap"><p class="eyebrow">Suara Pengunjung</p><h1>Pesan &amp; Kesan</h1><p>Bagikan pengalaman, saran, dan kesan Anda setelah mengunjungi website ini.</p></div></section>
+<section class="section wrap narrow">
+  <form id="feedbackForm" class="form-card">
+    <h2>Kirim Pesan dan Kesan</h2>
+    <label for="feedbackName">Nama</label>
+    <input id="feedbackName" type="text" placeholder="Masukkan nama Anda" required maxlength="50">
+    <label for="feedbackMessage">Pesan</label>
+    <textarea id="feedbackMessage" rows="3" placeholder="Tuliskan pesan atau saran..." required maxlength="500"></textarea>
+    <label for="feedbackImpression">Kesan</label>
+    <textarea id="feedbackImpression" rows="3" placeholder="Tuliskan kesan Anda..." required maxlength="500"></textarea>
+    <button class="btn" type="submit">Kirim Pesan &amp; Kesan</button>
+    <p class="form-note">Data contoh disimpan di browser perangkat Anda menggunakan localStorage.</p>
+  </form>
+  <h2 class="entries-title">Pesan dan Kesan Pengunjung</h2>
+  <div id="feedbackList" class="entries"><p class="empty-state">Belum ada pesan dan kesan.</p></div>
+</section>
+
+</main>
+<footer><div class="wrap footer-inner"><span>Més que un club</span><a href="index.html">Kembali ke Beranda</a><span>Website Profil FC Barcelona</span></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forum Komentar | FC Barcelona</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="logo%20barcelona%20baru.jpg" alt="" aria-hidden="true"><span>FC Barcelona</span></a>
+    <button class="menu-toggle" aria-label="Buka menu" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a><a href="sejarah.html">Sejarah</a>
+      <a href="pemain.html">Pemain berprestasi</a><a href="prestasi.html">Prestasi klub</a>
+      <a href="forum.html" aria-current="page">Forum</a><a href="kesan-pesan.html">Pesan &amp; Kesan</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-banner"><div class="wrap"><p class="eyebrow">Ruang Penggemar</p><h1>Forum Komentar</h1><p>Sampaikan pendapat, komentar, atau pertanyaan seputar FC Barcelona.</p></div></section>
+<section class="section wrap narrow">
+  <form id="commentForm" class="form-card">
+    <h2>Tulis Komentar</h2>
+    <label for="commentName">Nama</label>
+    <input id="commentName" name="name" type="text" placeholder="Masukkan nama Anda" required maxlength="50">
+    <label for="commentText">Komentar</label>
+    <textarea id="commentText" name="comment" rows="4" placeholder="Tulis komentar Anda..." required maxlength="500"></textarea>
+    <button class="btn" type="submit">Kirim Komentar</button>
+    <p class="form-note">Komentar pada contoh ini disimpan di browser perangkat Anda menggunakan localStorage.</p>
+  </form>
+  <div class="list-heading"><h2>Komentar Pengunjung</h2><button class="btn btn-outline btn-small" id="clearComments" type="button">Hapus Semua</button></div>
+  <div id="commentList" class="entries"><p class="empty-state">Belum ada komentar. Jadilah yang pertama berkomentar!</p></div>
+</section>
+
+</main>
+<footer><div class="wrap footer-inner"><span>Més que un club</span><a href="index.html">Kembali ke Beranda</a><span>Website Profil FC Barcelona</span></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
